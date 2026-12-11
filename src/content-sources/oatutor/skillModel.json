@@ -95,5 +95,86 @@
     ],
     "aca598bexp9a": [
         "algebra_with_exponents_and_logarithms"
+    ],
+    "a20771equad1a": [
+        "completing_the_square"
+    ],
+    "a20771equad3a": [
+        "the_discriminant"
+    ],
+    "a20771equad22a": [
+        "solving_quadratic_equations_by_factoring"
+    ],
+    "aeb11eedomain1a": [
+        "finding_the_domain_of_a_function_defined_by_an_equation"
+    ],
+    "aeb11eedomain9b": [
+        "finding_domains_and_ranges_of_the_toolkit_functions"
+    ],
+    "aeb11eedomain9a": [
+        "finding_domains_and_ranges_of_the_toolkit_functions"
+    ],
+    "aeb11eedomain29a": [
+        "finding_the_domain_of_a_function_defined_by_an_equation"
+    ],
+    "aa5ef86inv2a": [
+        "finding_the_inverse_of_a_matrix"
+    ],
+    "aa5ef86inv6a": [
+        "solving_a_system_of_linear_equations_using_the_inverse_of_a_matrix"
+    ],
+    "aa5ef86inv20a": [
+        "solving_a_2_\u00d7_2_system_using_the_inverse_of_a_matrix"
+    ],
+    "a20771equad2a": [
+        "completing_the_square"
+    ],
+    "a20771equad4a": [
+        "the_discriminant"
+    ],
+    "a20771equad5a": [
+        "the_discriminant"
+    ],
+    "a20771equad23a": [
+        "solving_quadratic_equations_by_factoring"
+    ],
+    "a20771equad24a": [
+        "solving_quadratic_equations_by_factoring"
+    ],
+    "aeb11eedomain2a": [
+        "finding_the_domain_of_a_function_defined_by_an_equation"
+    ],
+    "aeb11eedomain10b": [
+        "finding_domains_and_ranges_of_the_toolkit_functions"
+    ],
+    "aeb11eedomain10a": [
+        "finding_domains_and_ranges_of_the_toolkit_functions"
+    ],
+    "aeb11eedomain8a": [
+        "finding_domains_and_ranges_of_the_toolkit_functions"
+    ],
+    "aeb11eedomain8b": [
+        "finding_domains_and_ranges_of_the_toolkit_functions"
+    ],
+    "aeb11eedomain27a": [
+        "finding_the_domain_of_a_function_defined_by_an_equation"
+    ],
+    "aeb11eedomain30a": [
+        "finding_the_domain_of_a_function_defined_by_an_equation"
+    ],
+    "aa5ef86inv3a": [
+        "finding_the_inverse_of_a_matrix"
+    ],
+    "aa5ef86inv4a": [
+        "finding_the_inverse_of_a_matrix"
+    ],
+    "aa5ef86inv9a": [
+        "solving_a_system_of_linear_equations_using_the_inverse_of_a_matrix"
+    ],
+    "aa5ef86inv14a": [
+        "finding_the_multiplicative_inverse_of_2\u00d72_matrices_using_a_formula"
+    ],
+    "aa5ef86inv23a": [
+        "solving_a_2_\u00d7_2_system_using_the_inverse_of_a_matrix"
     ]
 }

@@ -380,6 +380,10 @@ class Platform extends React.Component {
     }
 
     this.lesson = lesson;
+    // Log which part of the meta-lesson arm is running (see Firebase.setMetaLessonPart).
+    (this.context || context)?.firebase?.setMetaLessonPart?.(
+      lesson?.isPartOfMetaLesson ? lesson.metaId ?? lesson.id : null
+    );
     const resolvedLessonLanguage = this._resolveLessonLanguage(lesson);
     this.props.enterCourse?.(lesson?.courseName, resolvedLessonLanguage || null);
 

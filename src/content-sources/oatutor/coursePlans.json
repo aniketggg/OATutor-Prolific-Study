@@ -1044,7 +1044,7 @@
             {
                 "id": "precalc-study-practice-chat",
                 "metaId": "PreCalc-standalone-practice",
-                "name": "PreCalc practice (standalone arm)",
+                "name": "Pre-Calculus",
                 "displayName": "Part 2",
                 "topics": "",
                 "allowRecycle": false,
@@ -1132,6 +1132,819 @@
                     "PreCalc-standalone-pretest",
                     "PreCalc-standalone-practice",
                     "PreCalc-standalone-posttest"
+                ]
+            }
+        ]
+    },
+    {
+        "courseName": "CalgQuadratic",
+        "courseOER": "",
+        "courseLicense": "",
+        "prolificCompletionCode": "TEST-CALG-QUAD",
+        "lessons": [
+            {
+                "metaId": "CalgQuadratic-noai-pretest",
+                "name": "CalgQuadratic pretest (noai arm)",
+                "displayName": "Part 1",
+                "topics": "",
+                "allowRecycle": false,
+                "doMasteryUpdate": false,
+                "showStuMastery": false,
+                "keepMCOrder": true,
+                "id": "calgquadratic-study-pretest",
+                "learningObjectives": {
+                    "completing_the_square": 0.95,
+                    "the_discriminant": 0.95,
+                    "solving_quadratic_equations_by_factoring": 0.95
+                },
+                "fixedProblemOrder": [
+                    "a20771equad1",
+                    "a20771equad3",
+                    "a20771equad22"
+                ],
+                "giveStuHints": false,
+                "giveStuFeedback": false,
+                "chat_display_mode": "Off"
+            },
+            {
+                "metaId": "CalgQuadratic-noai-practice",
+                "name": "CalgQuadratic practice (noai arm)",
+                "displayName": "Part 2",
+                "topics": "",
+                "allowRecycle": false,
+                "doMasteryUpdate": false,
+                "showStuMastery": false,
+                "keepMCOrder": true,
+                "id": "calgquadratic-study-practice",
+                "learningObjectives": {
+                    "completing_the_square": 0.95,
+                    "the_discriminant": 0.95,
+                    "solving_quadratic_equations_by_factoring": 0.95
+                },
+                "fixedProblemOrder": [
+                    "a20771equad2",
+                    "a20771equad4",
+                    "a20771equad5",
+                    "a20771equad23",
+                    "a20771equad24"
+                ],
+                "giveStuHints": true,
+                "giveStuFeedback": true,
+                "chat_display_mode": "Off"
+            },
+            {
+                "metaId": "CalgQuadratic-noai-posttest",
+                "name": "CalgQuadratic posttest (noai arm)",
+                "displayName": "Part 3",
+                "topics": "",
+                "allowRecycle": false,
+                "doMasteryUpdate": false,
+                "showStuMastery": false,
+                "keepMCOrder": true,
+                "id": "calgquadratic-study-posttest",
+                "learningObjectives": {
+                    "completing_the_square": 0.95,
+                    "the_discriminant": 0.95,
+                    "solving_quadratic_equations_by_factoring": 0.95
+                },
+                "fixedProblemOrder": [
+                    "a20771equad1",
+                    "a20771equad3",
+                    "a20771equad22"
+                ],
+                "giveStuHints": false,
+                "giveStuFeedback": false,
+                "chat_display_mode": "Off"
+            },
+            {
+                "metaId": "CalgQuadratic-hybrid-pretest",
+                "name": "CalgQuadratic pretest (hybrid arm)",
+                "displayName": "Part 1",
+                "topics": "",
+                "allowRecycle": false,
+                "doMasteryUpdate": false,
+                "showStuMastery": false,
+                "keepMCOrder": true,
+                "id": "calgquadratic-study-pretest",
+                "learningObjectives": {
+                    "completing_the_square": 0.95,
+                    "the_discriminant": 0.95,
+                    "solving_quadratic_equations_by_factoring": 0.95
+                },
+                "fixedProblemOrder": [
+                    "a20771equad1",
+                    "a20771equad3",
+                    "a20771equad22"
+                ],
+                "giveStuHints": false,
+                "giveStuFeedback": false,
+                "chat_display_mode": "Off"
+            },
+            {
+                "metaId": "CalgQuadratic-hybrid-practice",
+                "name": "CalgQuadratic practice (hybrid arm)",
+                "displayName": "Part 2",
+                "topics": "",
+                "allowRecycle": false,
+                "doMasteryUpdate": false,
+                "showStuMastery": false,
+                "keepMCOrder": true,
+                "id": "calgquadratic-study-practice",
+                "learningObjectives": {
+                    "completing_the_square": 0.95,
+                    "the_discriminant": 0.95,
+                    "solving_quadratic_equations_by_factoring": 0.95
+                },
+                "fixedProblemOrder": [
+                    "a20771equad2",
+                    "a20771equad4",
+                    "a20771equad5",
+                    "a20771equad23",
+                    "a20771equad24"
+                ],
+                "giveStuHints": true,
+                "giveStuFeedback": true,
+                "chat_display_mode": "Window",
+                "chat_prompt": "PROMPTv2.txt"
+            },
+            {
+                "metaId": "CalgQuadratic-hybrid-posttest",
+                "name": "CalgQuadratic posttest (hybrid arm)",
+                "displayName": "Part 3",
+                "topics": "",
+                "allowRecycle": false,
+                "doMasteryUpdate": false,
+                "showStuMastery": false,
+                "keepMCOrder": true,
+                "id": "calgquadratic-study-posttest",
+                "learningObjectives": {
+                    "completing_the_square": 0.95,
+                    "the_discriminant": 0.95,
+                    "solving_quadratic_equations_by_factoring": 0.95
+                },
+                "fixedProblemOrder": [
+                    "a20771equad1",
+                    "a20771equad3",
+                    "a20771equad22"
+                ],
+                "giveStuHints": false,
+                "giveStuFeedback": false,
+                "chat_display_mode": "Off"
+            },
+            {
+                "metaId": "CalgQuadratic-standalone-pretest",
+                "name": "CalgQuadratic pretest (standalone arm)",
+                "displayName": "Part 1",
+                "topics": "",
+                "allowRecycle": false,
+                "doMasteryUpdate": false,
+                "showStuMastery": false,
+                "keepMCOrder": true,
+                "id": "calgquadratic-study-pretest",
+                "learningObjectives": {
+                    "completing_the_square": 0.95,
+                    "the_discriminant": 0.95,
+                    "solving_quadratic_equations_by_factoring": 0.95
+                },
+                "fixedProblemOrder": [
+                    "a20771equad1",
+                    "a20771equad3",
+                    "a20771equad22"
+                ],
+                "giveStuHints": false,
+                "giveStuFeedback": false,
+                "chat_display_mode": "Off"
+            },
+            {
+                "metaId": "CalgQuadratic-standalone-practice",
+                "name": "College Algebra: Quadratic Equations",
+                "displayName": "Part 2",
+                "topics": "quadratic equations",
+                "allowRecycle": false,
+                "doMasteryUpdate": false,
+                "showStuMastery": false,
+                "keepMCOrder": true,
+                "id": "calgquadratic-study-practice-chat",
+                "learningObjectives": {
+                    "completing_the_square": 0.95,
+                    "the_discriminant": 0.95,
+                    "solving_quadratic_equations_by_factoring": 0.95
+                },
+                "chat_display_mode": "Full",
+                "chat_min_minutes": 1
+            },
+            {
+                "metaId": "CalgQuadratic-standalone-posttest",
+                "name": "CalgQuadratic posttest (standalone arm)",
+                "displayName": "Part 3",
+                "topics": "",
+                "allowRecycle": false,
+                "doMasteryUpdate": false,
+                "showStuMastery": false,
+                "keepMCOrder": true,
+                "id": "calgquadratic-study-posttest",
+                "learningObjectives": {
+                    "completing_the_square": 0.95,
+                    "the_discriminant": 0.95,
+                    "solving_quadratic_equations_by_factoring": 0.95
+                },
+                "fixedProblemOrder": [
+                    "a20771equad1",
+                    "a20771equad3",
+                    "a20771equad22"
+                ],
+                "giveStuHints": false,
+                "giveStuFeedback": false,
+                "chat_display_mode": "Off"
+            }
+        ],
+        "metaLessons": [
+            {
+                "id": "meta-CalgQuadratic",
+                "type": "meta_lesson",
+                "name": "College Algebra Study",
+                "order": "random",
+                "choose": "1",
+                "lessons": [
+                    "meta-CalgQuadratic-noai",
+                    "meta-CalgQuadratic-hybrid",
+                    "meta-CalgQuadratic-standalone"
+                ]
+            },
+            {
+                "id": "meta-CalgQuadratic-noai",
+                "type": "meta_lesson",
+                "name": "College Algebra Study",
+                "order": "sequence",
+                "choose": "all",
+                "lessons": [
+                    "CalgQuadratic-noai-pretest",
+                    "CalgQuadratic-noai-practice",
+                    "CalgQuadratic-noai-posttest"
+                ]
+            },
+            {
+                "id": "meta-CalgQuadratic-hybrid",
+                "type": "meta_lesson",
+                "name": "College Algebra Study",
+                "order": "sequence",
+                "choose": "all",
+                "lessons": [
+                    "CalgQuadratic-hybrid-pretest",
+                    "CalgQuadratic-hybrid-practice",
+                    "CalgQuadratic-hybrid-posttest"
+                ]
+            },
+            {
+                "id": "meta-CalgQuadratic-standalone",
+                "type": "meta_lesson",
+                "name": "College Algebra Study",
+                "order": "sequence",
+                "choose": "all",
+                "lessons": [
+                    "CalgQuadratic-standalone-pretest",
+                    "CalgQuadratic-standalone-practice",
+                    "CalgQuadratic-standalone-posttest"
+                ]
+            }
+        ]
+    },
+    {
+        "courseName": "CalgDomain",
+        "courseOER": "",
+        "courseLicense": "",
+        "prolificCompletionCode": "TEST-CALG-DOM",
+        "lessons": [
+            {
+                "metaId": "CalgDomain-noai-pretest",
+                "name": "CalgDomain pretest (noai arm)",
+                "displayName": "Part 1",
+                "topics": "",
+                "allowRecycle": false,
+                "doMasteryUpdate": false,
+                "showStuMastery": false,
+                "keepMCOrder": true,
+                "id": "calgdomain-study-pretest",
+                "learningObjectives": {
+                    "finding_the_domain_of_a_function_defined_by_an_equation": 0.95,
+                    "finding_domains_and_ranges_of_the_toolkit_functions": 0.95
+                },
+                "fixedProblemOrder": [
+                    "aeb11eedomain1",
+                    "aeb11eedomain9",
+                    "aeb11eedomain29"
+                ],
+                "giveStuHints": false,
+                "giveStuFeedback": false,
+                "chat_display_mode": "Off"
+            },
+            {
+                "metaId": "CalgDomain-noai-practice",
+                "name": "CalgDomain practice (noai arm)",
+                "displayName": "Part 2",
+                "topics": "",
+                "allowRecycle": false,
+                "doMasteryUpdate": false,
+                "showStuMastery": false,
+                "keepMCOrder": true,
+                "id": "calgdomain-study-practice",
+                "learningObjectives": {
+                    "finding_the_domain_of_a_function_defined_by_an_equation": 0.95,
+                    "finding_domains_and_ranges_of_the_toolkit_functions": 0.95
+                },
+                "fixedProblemOrder": [
+                    "aeb11eedomain2",
+                    "aeb11eedomain10",
+                    "aeb11eedomain8",
+                    "aeb11eedomain27",
+                    "aeb11eedomain30"
+                ],
+                "giveStuHints": true,
+                "giveStuFeedback": true,
+                "chat_display_mode": "Off"
+            },
+            {
+                "metaId": "CalgDomain-noai-posttest",
+                "name": "CalgDomain posttest (noai arm)",
+                "displayName": "Part 3",
+                "topics": "",
+                "allowRecycle": false,
+                "doMasteryUpdate": false,
+                "showStuMastery": false,
+                "keepMCOrder": true,
+                "id": "calgdomain-study-posttest",
+                "learningObjectives": {
+                    "finding_the_domain_of_a_function_defined_by_an_equation": 0.95,
+                    "finding_domains_and_ranges_of_the_toolkit_functions": 0.95
+                },
+                "fixedProblemOrder": [
+                    "aeb11eedomain1",
+                    "aeb11eedomain9",
+                    "aeb11eedomain29"
+                ],
+                "giveStuHints": false,
+                "giveStuFeedback": false,
+                "chat_display_mode": "Off"
+            },
+            {
+                "metaId": "CalgDomain-hybrid-pretest",
+                "name": "CalgDomain pretest (hybrid arm)",
+                "displayName": "Part 1",
+                "topics": "",
+                "allowRecycle": false,
+                "doMasteryUpdate": false,
+                "showStuMastery": false,
+                "keepMCOrder": true,
+                "id": "calgdomain-study-pretest",
+                "learningObjectives": {
+                    "finding_the_domain_of_a_function_defined_by_an_equation": 0.95,
+                    "finding_domains_and_ranges_of_the_toolkit_functions": 0.95
+                },
+                "fixedProblemOrder": [
+                    "aeb11eedomain1",
+                    "aeb11eedomain9",
+                    "aeb11eedomain29"
+                ],
+                "giveStuHints": false,
+                "giveStuFeedback": false,
+                "chat_display_mode": "Off"
+            },
+            {
+                "metaId": "CalgDomain-hybrid-practice",
+                "name": "CalgDomain practice (hybrid arm)",
+                "displayName": "Part 2",
+                "topics": "",
+                "allowRecycle": false,
+                "doMasteryUpdate": false,
+                "showStuMastery": false,
+                "keepMCOrder": true,
+                "id": "calgdomain-study-practice",
+                "learningObjectives": {
+                    "finding_the_domain_of_a_function_defined_by_an_equation": 0.95,
+                    "finding_domains_and_ranges_of_the_toolkit_functions": 0.95
+                },
+                "fixedProblemOrder": [
+                    "aeb11eedomain2",
+                    "aeb11eedomain10",
+                    "aeb11eedomain8",
+                    "aeb11eedomain27",
+                    "aeb11eedomain30"
+                ],
+                "giveStuHints": true,
+                "giveStuFeedback": true,
+                "chat_display_mode": "Window",
+                "chat_prompt": "PROMPTv2.txt"
+            },
+            {
+                "metaId": "CalgDomain-hybrid-posttest",
+                "name": "CalgDomain posttest (hybrid arm)",
+                "displayName": "Part 3",
+                "topics": "",
+                "allowRecycle": false,
+                "doMasteryUpdate": false,
+                "showStuMastery": false,
+                "keepMCOrder": true,
+                "id": "calgdomain-study-posttest",
+                "learningObjectives": {
+                    "finding_the_domain_of_a_function_defined_by_an_equation": 0.95,
+                    "finding_domains_and_ranges_of_the_toolkit_functions": 0.95
+                },
+                "fixedProblemOrder": [
+                    "aeb11eedomain1",
+                    "aeb11eedomain9",
+                    "aeb11eedomain29"
+                ],
+                "giveStuHints": false,
+                "giveStuFeedback": false,
+                "chat_display_mode": "Off"
+            },
+            {
+                "metaId": "CalgDomain-standalone-pretest",
+                "name": "CalgDomain pretest (standalone arm)",
+                "displayName": "Part 1",
+                "topics": "",
+                "allowRecycle": false,
+                "doMasteryUpdate": false,
+                "showStuMastery": false,
+                "keepMCOrder": true,
+                "id": "calgdomain-study-pretest",
+                "learningObjectives": {
+                    "finding_the_domain_of_a_function_defined_by_an_equation": 0.95,
+                    "finding_domains_and_ranges_of_the_toolkit_functions": 0.95
+                },
+                "fixedProblemOrder": [
+                    "aeb11eedomain1",
+                    "aeb11eedomain9",
+                    "aeb11eedomain29"
+                ],
+                "giveStuHints": false,
+                "giveStuFeedback": false,
+                "chat_display_mode": "Off"
+            },
+            {
+                "metaId": "CalgDomain-standalone-practice",
+                "name": "College Algebra: Domain and Range",
+                "displayName": "Part 2",
+                "topics": "domain and range of functions",
+                "allowRecycle": false,
+                "doMasteryUpdate": false,
+                "showStuMastery": false,
+                "keepMCOrder": true,
+                "id": "calgdomain-study-practice-chat",
+                "learningObjectives": {
+                    "finding_the_domain_of_a_function_defined_by_an_equation": 0.95,
+                    "finding_domains_and_ranges_of_the_toolkit_functions": 0.95
+                },
+                "chat_display_mode": "Full",
+                "chat_min_minutes": 1
+            },
+            {
+                "metaId": "CalgDomain-standalone-posttest",
+                "name": "CalgDomain posttest (standalone arm)",
+                "displayName": "Part 3",
+                "topics": "",
+                "allowRecycle": false,
+                "doMasteryUpdate": false,
+                "showStuMastery": false,
+                "keepMCOrder": true,
+                "id": "calgdomain-study-posttest",
+                "learningObjectives": {
+                    "finding_the_domain_of_a_function_defined_by_an_equation": 0.95,
+                    "finding_domains_and_ranges_of_the_toolkit_functions": 0.95
+                },
+                "fixedProblemOrder": [
+                    "aeb11eedomain1",
+                    "aeb11eedomain9",
+                    "aeb11eedomain29"
+                ],
+                "giveStuHints": false,
+                "giveStuFeedback": false,
+                "chat_display_mode": "Off"
+            }
+        ],
+        "metaLessons": [
+            {
+                "id": "meta-CalgDomain",
+                "type": "meta_lesson",
+                "name": "College Algebra Study",
+                "order": "random",
+                "choose": "1",
+                "lessons": [
+                    "meta-CalgDomain-noai",
+                    "meta-CalgDomain-hybrid",
+                    "meta-CalgDomain-standalone"
+                ]
+            },
+            {
+                "id": "meta-CalgDomain-noai",
+                "type": "meta_lesson",
+                "name": "College Algebra Study",
+                "order": "sequence",
+                "choose": "all",
+                "lessons": [
+                    "CalgDomain-noai-pretest",
+                    "CalgDomain-noai-practice",
+                    "CalgDomain-noai-posttest"
+                ]
+            },
+            {
+                "id": "meta-CalgDomain-hybrid",
+                "type": "meta_lesson",
+                "name": "College Algebra Study",
+                "order": "sequence",
+                "choose": "all",
+                "lessons": [
+                    "CalgDomain-hybrid-pretest",
+                    "CalgDomain-hybrid-practice",
+                    "CalgDomain-hybrid-posttest"
+                ]
+            },
+            {
+                "id": "meta-CalgDomain-standalone",
+                "type": "meta_lesson",
+                "name": "College Algebra Study",
+                "order": "sequence",
+                "choose": "all",
+                "lessons": [
+                    "CalgDomain-standalone-pretest",
+                    "CalgDomain-standalone-practice",
+                    "CalgDomain-standalone-posttest"
+                ]
+            }
+        ]
+    },
+    {
+        "courseName": "CalgInverse",
+        "courseOER": "",
+        "courseLicense": "",
+        "prolificCompletionCode": "TEST-CALG-INV",
+        "lessons": [
+            {
+                "metaId": "CalgInverse-noai-pretest",
+                "name": "CalgInverse pretest (noai arm)",
+                "displayName": "Part 1",
+                "topics": "",
+                "allowRecycle": false,
+                "doMasteryUpdate": false,
+                "showStuMastery": false,
+                "keepMCOrder": true,
+                "id": "calginverse-study-pretest",
+                "learningObjectives": {
+                    "finding_the_inverse_of_a_matrix": 0.95,
+                    "solving_a_system_of_linear_equations_using_the_inverse_of_a_matrix": 0.95,
+                    "solving_a_2_×_2_system_using_the_inverse_of_a_matrix": 0.95
+                },
+                "fixedProblemOrder": [
+                    "aa5ef86inv2",
+                    "aa5ef86inv6",
+                    "aa5ef86inv20"
+                ],
+                "giveStuHints": false,
+                "giveStuFeedback": false,
+                "chat_display_mode": "Off"
+            },
+            {
+                "metaId": "CalgInverse-noai-practice",
+                "name": "CalgInverse practice (noai arm)",
+                "displayName": "Part 2",
+                "topics": "",
+                "allowRecycle": false,
+                "doMasteryUpdate": false,
+                "showStuMastery": false,
+                "keepMCOrder": true,
+                "id": "calginverse-study-practice",
+                "learningObjectives": {
+                    "finding_the_inverse_of_a_matrix": 0.95,
+                    "solving_a_system_of_linear_equations_using_the_inverse_of_a_matrix": 0.95,
+                    "finding_the_multiplicative_inverse_of_2×2_matrices_using_a_formula": 0.95,
+                    "solving_a_2_×_2_system_using_the_inverse_of_a_matrix": 0.95
+                },
+                "fixedProblemOrder": [
+                    "aa5ef86inv3",
+                    "aa5ef86inv4",
+                    "aa5ef86inv9",
+                    "aa5ef86inv14",
+                    "aa5ef86inv23"
+                ],
+                "giveStuHints": true,
+                "giveStuFeedback": true,
+                "chat_display_mode": "Off"
+            },
+            {
+                "metaId": "CalgInverse-noai-posttest",
+                "name": "CalgInverse posttest (noai arm)",
+                "displayName": "Part 3",
+                "topics": "",
+                "allowRecycle": false,
+                "doMasteryUpdate": false,
+                "showStuMastery": false,
+                "keepMCOrder": true,
+                "id": "calginverse-study-posttest",
+                "learningObjectives": {
+                    "finding_the_inverse_of_a_matrix": 0.95,
+                    "solving_a_system_of_linear_equations_using_the_inverse_of_a_matrix": 0.95,
+                    "solving_a_2_×_2_system_using_the_inverse_of_a_matrix": 0.95
+                },
+                "fixedProblemOrder": [
+                    "aa5ef86inv2",
+                    "aa5ef86inv6",
+                    "aa5ef86inv20"
+                ],
+                "giveStuHints": false,
+                "giveStuFeedback": false,
+                "chat_display_mode": "Off"
+            },
+            {
+                "metaId": "CalgInverse-hybrid-pretest",
+                "name": "CalgInverse pretest (hybrid arm)",
+                "displayName": "Part 1",
+                "topics": "",
+                "allowRecycle": false,
+                "doMasteryUpdate": false,
+                "showStuMastery": false,
+                "keepMCOrder": true,
+                "id": "calginverse-study-pretest",
+                "learningObjectives": {
+                    "finding_the_inverse_of_a_matrix": 0.95,
+                    "solving_a_system_of_linear_equations_using_the_inverse_of_a_matrix": 0.95,
+                    "solving_a_2_×_2_system_using_the_inverse_of_a_matrix": 0.95
+                },
+                "fixedProblemOrder": [
+                    "aa5ef86inv2",
+                    "aa5ef86inv6",
+                    "aa5ef86inv20"
+                ],
+                "giveStuHints": false,
+                "giveStuFeedback": false,
+                "chat_display_mode": "Off"
+            },
+            {
+                "metaId": "CalgInverse-hybrid-practice",
+                "name": "CalgInverse practice (hybrid arm)",
+                "displayName": "Part 2",
+                "topics": "",
+                "allowRecycle": false,
+                "doMasteryUpdate": false,
+                "showStuMastery": false,
+                "keepMCOrder": true,
+                "id": "calginverse-study-practice",
+                "learningObjectives": {
+                    "finding_the_inverse_of_a_matrix": 0.95,
+                    "solving_a_system_of_linear_equations_using_the_inverse_of_a_matrix": 0.95,
+                    "finding_the_multiplicative_inverse_of_2×2_matrices_using_a_formula": 0.95,
+                    "solving_a_2_×_2_system_using_the_inverse_of_a_matrix": 0.95
+                },
+                "fixedProblemOrder": [
+                    "aa5ef86inv3",
+                    "aa5ef86inv4",
+                    "aa5ef86inv9",
+                    "aa5ef86inv14",
+                    "aa5ef86inv23"
+                ],
+                "giveStuHints": true,
+                "giveStuFeedback": true,
+                "chat_display_mode": "Window",
+                "chat_prompt": "PROMPTv2.txt"
+            },
+            {
+                "metaId": "CalgInverse-hybrid-posttest",
+                "name": "CalgInverse posttest (hybrid arm)",
+                "displayName": "Part 3",
+                "topics": "",
+                "allowRecycle": false,
+                "doMasteryUpdate": false,
+                "showStuMastery": false,
+                "keepMCOrder": true,
+                "id": "calginverse-study-posttest",
+                "learningObjectives": {
+                    "finding_the_inverse_of_a_matrix": 0.95,
+                    "solving_a_system_of_linear_equations_using_the_inverse_of_a_matrix": 0.95,
+                    "solving_a_2_×_2_system_using_the_inverse_of_a_matrix": 0.95
+                },
+                "fixedProblemOrder": [
+                    "aa5ef86inv2",
+                    "aa5ef86inv6",
+                    "aa5ef86inv20"
+                ],
+                "giveStuHints": false,
+                "giveStuFeedback": false,
+                "chat_display_mode": "Off"
+            },
+            {
+                "metaId": "CalgInverse-standalone-pretest",
+                "name": "CalgInverse pretest (standalone arm)",
+                "displayName": "Part 1",
+                "topics": "",
+                "allowRecycle": false,
+                "doMasteryUpdate": false,
+                "showStuMastery": false,
+                "keepMCOrder": true,
+                "id": "calginverse-study-pretest",
+                "learningObjectives": {
+                    "finding_the_inverse_of_a_matrix": 0.95,
+                    "solving_a_system_of_linear_equations_using_the_inverse_of_a_matrix": 0.95,
+                    "solving_a_2_×_2_system_using_the_inverse_of_a_matrix": 0.95
+                },
+                "fixedProblemOrder": [
+                    "aa5ef86inv2",
+                    "aa5ef86inv6",
+                    "aa5ef86inv20"
+                ],
+                "giveStuHints": false,
+                "giveStuFeedback": false,
+                "chat_display_mode": "Off"
+            },
+            {
+                "metaId": "CalgInverse-standalone-practice",
+                "name": "College Algebra: Systems with Inverses",
+                "displayName": "Part 2",
+                "topics": "solving systems of linear equations using matrix inverses",
+                "allowRecycle": false,
+                "doMasteryUpdate": false,
+                "showStuMastery": false,
+                "keepMCOrder": true,
+                "id": "calginverse-study-practice-chat",
+                "learningObjectives": {
+                    "finding_the_inverse_of_a_matrix": 0.95,
+                    "solving_a_system_of_linear_equations_using_the_inverse_of_a_matrix": 0.95,
+                    "finding_the_multiplicative_inverse_of_2×2_matrices_using_a_formula": 0.95,
+                    "solving_a_2_×_2_system_using_the_inverse_of_a_matrix": 0.95
+                },
+                "chat_display_mode": "Full",
+                "chat_min_minutes": 1
+            },
+            {
+                "metaId": "CalgInverse-standalone-posttest",
+                "name": "CalgInverse posttest (standalone arm)",
+                "displayName": "Part 3",
+                "topics": "",
+                "allowRecycle": false,
+                "doMasteryUpdate": false,
+                "showStuMastery": false,
+                "keepMCOrder": true,
+                "id": "calginverse-study-posttest",
+                "learningObjectives": {
+                    "finding_the_inverse_of_a_matrix": 0.95,
+                    "solving_a_system_of_linear_equations_using_the_inverse_of_a_matrix": 0.95,
+                    "solving_a_2_×_2_system_using_the_inverse_of_a_matrix": 0.95
+                },
+                "fixedProblemOrder": [
+                    "aa5ef86inv2",
+                    "aa5ef86inv6",
+                    "aa5ef86inv20"
+                ],
+                "giveStuHints": false,
+                "giveStuFeedback": false,
+                "chat_display_mode": "Off"
+            }
+        ],
+        "metaLessons": [
+            {
+                "id": "meta-CalgInverse",
+                "type": "meta_lesson",
+                "name": "College Algebra Study",
+                "order": "random",
+                "choose": "1",
+                "lessons": [
+                    "meta-CalgInverse-noai",
+                    "meta-CalgInverse-hybrid",
+                    "meta-CalgInverse-standalone"
+                ]
+            },
+            {
+                "id": "meta-CalgInverse-noai",
+                "type": "meta_lesson",
+                "name": "College Algebra Study",
+                "order": "sequence",
+                "choose": "all",
+                "lessons": [
+                    "CalgInverse-noai-pretest",
+                    "CalgInverse-noai-practice",
+                    "CalgInverse-noai-posttest"
+                ]
+            },
+            {
+                "id": "meta-CalgInverse-hybrid",
+                "type": "meta_lesson",
+                "name": "College Algebra Study",
+                "order": "sequence",
+                "choose": "all",
+                "lessons": [
+                    "CalgInverse-hybrid-pretest",
+                    "CalgInverse-hybrid-practice",
+                    "CalgInverse-hybrid-posttest"
+                ]
+            },
+            {
+                "id": "meta-CalgInverse-standalone",
+                "type": "meta_lesson",
+                "name": "College Algebra Study",
+                "order": "sequence",
+                "choose": "all",
+                "lessons": [
+                    "CalgInverse-standalone-pretest",
+                    "CalgInverse-standalone-practice",
+                    "CalgInverse-standalone-posttest"
                 ]
             }
         ]

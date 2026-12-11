@@ -96,6 +96,7 @@ class Firebase {
         this.prolificContext = prolificContext || {};
         this.metaLessonId = null;
         this.metaLessonArm = null;
+        this.metaLessonPart = null;
     }
 
     /**
@@ -109,6 +110,17 @@ class Firebase {
     setMetaLessonAssignment(metaLessonId, metaLessonArm) {
         this.metaLessonId = metaLessonId ?? null;
         this.metaLessonArm = metaLessonArm ?? null;
+    }
+
+    /**
+     * Records which part of the assigned arm is running (the sub-lesson's metaId,
+     * e.g. "CollegeAlgebra-hybrid-posttest"). Needed because the pre-test and
+     * post-test can use identical problems, so problemID alone cannot tell them apart.
+     *
+     * @param metaLessonPart metaId of the current sub-lesson, or null outside a meta-lesson
+     */
+    setMetaLessonPart(metaLessonPart) {
+        this.metaLessonPart = metaLessonPart ?? null;
     }
 
     getCollectionName(targetCollection) {
@@ -234,6 +246,7 @@ class Firebase {
             treatment: this.treatment,
             meta_lesson_id: this.metaLessonId ?? "n/a",
             meta_lesson_arm: this.metaLessonArm ?? "n/a",
+            meta_lesson_part: this.metaLessonPart ?? "n/a",
             prolific_pid: this.prolificContext?.prolific_pid ?? "n/a",
             prolific_study_id: this.prolificContext?.prolific_study_id ?? "n/a",
             prolific_session_id:
@@ -498,6 +511,7 @@ class Firebase {
                 this.prolificContext?.prolific_session_id ?? "n/a",
             meta_lesson_id: this.metaLessonId ?? "n/a",
             meta_lesson_arm: this.metaLessonArm ?? "n/a",
+            meta_lesson_part: this.metaLessonPart ?? "n/a",
         };
     }
 
